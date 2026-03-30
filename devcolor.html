@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevColor — Guia de Cores</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>DevColor</h1>
+    <p>Guia interativo de cores CSS</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <input type="text" id="search" placeholder="Buscar cor...">
+      <button id="addBtn">Adicionar</button>
+      <button id="randomBtn">Aleatória</button>
+    </section>
+
+    <section class="filters">
+      <button onclick="filtrarCategoria('todos')">Todos</button>
+      <button onclick="filtrarCategoria('vermelho')">Vermelhos</button>
+      <button onclick="filtrarCategoria('verde')">Verdes</button>
+      <button onclick="filtrarCategoria('azul')">Azuis</button>
+      <button onclick="filtrarCategoria('neutro')">Neutros</button>
+      <button onclick="filtrarCategoria('outros')">Outros</button>
+    </section>
+
+    <section id="colorList" class="grid"></section>
+  </main>
+
+  <footer>
+    <p>Projeto UC1 — Senac</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

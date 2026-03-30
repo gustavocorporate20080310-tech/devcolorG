@@ -1,0 +1,123 @@
+:root {
+  --bg: #0b0b14;
+  --card: #151528;
+  --glass: rgba(255, 255, 255, 0.05);
+  --accent: #00e5ff;
+  --text: #eaeaf0;
+}
+
+body {
+  background: linear-gradient(135deg, #0b0b14, #111122);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 3rem;
+  background: linear-gradient(90deg, #00e5ff, #ff3d7f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.controls input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: var(--glass);
+  color: white;
+}
+
+.controls button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #00e5ff, #ff3d7f);
+  color: white;
+  cursor: pointer;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* CARD MODERNO */
+.card {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  transition: .3s;
+  animation: fadeIn .4s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+}
+
+/* COLOR */
+.color-box {
+  height: 70px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVO */
+@media (max-width:600px) {
+  .controls {
+    flex-direction: column;
+  }
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: var(--glass);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filters button:hover {
+  background: var(--accent);
+}
